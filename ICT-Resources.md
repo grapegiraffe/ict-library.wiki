@@ -1,114 +1,63 @@
-Welcome to the ict-library wiki!
-# Blank
+[[2022 Content.pdf](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/9ba5bfa0-d29f-4f48-9525-7cad11aa2460/2022_Content.pdf)](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/9ba5bfa0-d29f-4f48-9525-7cad11aa2460/2022_Content.pdf)
 
-[[Search](https://www.notion.so/Search-cb90b93619de44a585c9b287c4cda98d)](https://www.notion.so/Search-cb90b93619de44a585c9b287c4cda98d)
+![2022 Content_Page_01.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/66fa63f1-1a56-4acf-80e1-8d6a8469c22a/2022_Content_Page_01.png)
 
-[[2022 Content PDF v2](https://www.notion.so/2022-Content-PDF-v2-a63c64af3ac74d039b36cae5a0d5d50c)](https://www.notion.so/2022-Content-PDF-v2-a63c64af3ac74d039b36cae5a0d5d50c)
+![2022 Content_Page_02.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/64ff49f0-37b4-48b5-86d0-ae3173ac10e7/2022_Content_Page_02.png)
 
-[[3 Drive Pattern](https://www.notion.so/3-Drive-Pattern-fde095dfad844b94a30865cbc45ef398)](https://www.notion.so/3-Drive-Pattern-fde095dfad844b94a30865cbc45ef398)
+![2022 Content_Page_03.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/2897c41f-817f-4103-8010-c147c550137b/2022_Content_Page_03.png)
 
-[[August 2022 ICT Breakdown](https://www.notion.so/August-2022-ICT-Breakdown-56b7a273243e4216b297424b90e78ac9)](https://www.notion.so/August-2022-ICT-Breakdown-56b7a273243e4216b297424b90e78ac9)
+![2022 Content_Page_04.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/91abda3c-e206-4b32-a319-0c646584e9ac/2022_Content_Page_04.png)
 
-[[Balanced price range](https://www.notion.so/Balanced-price-range-c3e4bc78f8ef46b682911721e616e601)](https://www.notion.so/Balanced-price-range-c3e4bc78f8ef46b682911721e616e601)
+![2022 Content_Page_05.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/222f186a-89a2-466c-ad69-5979038350c3/2022_Content_Page_05.png)
 
-[[Block ](https://www.notion.so/Block-44755f519a2f46c181c5f84368b52b1b)](https://www.notion.so/Block-44755f519a2f46c181c5f84368b52b1b)
+![2022 Content_Page_06.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/dc8a0266-0279-4e7f-b1d3-1b0888dabfaa/2022_Content_Page_06.png)
 
-[[Box Model](https://www.notion.so/Box-Model-6d6090f61b0b40de96c4b6e22d734150)](https://www.notion.so/Box-Model-6d6090f61b0b40de96c4b6e22d734150)
+![2022 Content_Page_07.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c8259bcc-419b-4bed-b6a4-a673f9268de5/2022_Content_Page_07.png)
 
-[[Breaker](https://www.notion.so/Breaker-775d46cbd18d4838a7f2cc2619cd4131)](https://www.notion.so/Breaker-775d46cbd18d4838a7f2cc2619cd4131)
+![2022 Content_Page_08.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/78c414f8-16a6-4b10-8ee7-4150827d422c/2022_Content_Page_08.png)
 
-[[Breakers](https://www.notion.so/Breakers-15bffbb506c94fbba08d47c36eaf8324)](https://www.notion.so/Breakers-15bffbb506c94fbba08d47c36eaf8324)
+![2022 Content_Page_09.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/4c281d21-8bcd-4bd1-a1be-4062d7e31616/2022_Content_Page_09.png)
 
-[[BTC EXAMPLE](https://www.notion.so/BTC-EXAMPLE-b2256931eea34c79bba66d545d655d9e)](https://www.notion.so/BTC-EXAMPLE-b2256931eea34c79bba66d545d655d9e)
+![2022 Content_Page_10.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/bae36993-db01-4370-baf6-4a200a86391a/2022_Content_Page_10.png)
 
-[[Central Bank’s Dealing Range](https://www.notion.so/Central-Bank-s-Dealing-Range-6201481abeed4fa7a7792a6a7ea389b0)](https://www.notion.so/Central-Bank-s-Dealing-Range-6201481abeed4fa7a7792a6a7ea389b0)
+![2022 Content_Page_11.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/abd29af8-9c1d-4bd9-b1cd-718f2ccb0635/2022_Content_Page_11.png)
 
-[[Classic Buy Day Example](https://www.notion.so/Classic-Buy-Day-Example-f53cc35b8eb64684a3a2dc902335632a)](https://www.notion.so/Classic-Buy-Day-Example-f53cc35b8eb64684a3a2dc902335632a)
+![2022 Content_Page_12.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/97176497-dc72-4245-80f2-aead08831d54/2022_Content_Page_12.png)
 
-[[Classic Sell Day Example](https://www.notion.so/Classic-Sell-Day-Example-b8938910445a4127913f197d6052e651)](https://www.notion.so/Classic-Sell-Day-Example-b8938910445a4127913f197d6052e651)
+![2022 Content_Page_13.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3a332a3f-cb4d-4306-89d6-34238a62db2d/2022_Content_Page_13.png)
 
-[[Core Content](https://www.notion.so/Core-Content-a9de3f24ef2148f9a614f72cb1f911d3)](https://www.notion.so/Core-Content-a9de3f24ef2148f9a614f72cb1f911d3)
+![2022 Content_Page_14.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/0d4b2e19-3796-4495-95f9-01589efb386a/2022_Content_Page_14.png)
 
-[[Dealing ranges](https://www.notion.so/Dealing-ranges-d351eb99a8944c5f86d92a81c6d1fcb3)](https://www.notion.so/Dealing-ranges-d351eb99a8944c5f86d92a81c6d1fcb3)
+![2022 Content_Page_15.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/d1004de7-bc82-434f-acf0-2b3a5f962c9a/2022_Content_Page_15.png)
 
-[[Displacement](https://www.notion.so/Displacement-46a1832f934c4a6da447a941d89904b3)](https://www.notion.so/Displacement-46a1832f934c4a6da447a941d89904b3)
+![2022 Content_Page_16.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a4d3d26d-84dc-4186-802e-84ef97ef5cb8/2022_Content_Page_16.png)
 
-[[DR](https://www.notion.so/DR-79b1941247874557baaef2b6c839fb78)](https://www.notion.so/DR-79b1941247874557baaef2b6c839fb78)
+![2022 Content_Page_17.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/4ba8b07f-997b-4082-82a3-3a1bc66071ef/2022_Content_Page_17.png)
 
-[**ICT Mentorship Core Content   Month 12   Intraday Top Down Analysis** ](https://www.notion.so/ICT-Mentorship-Core-Content-Month-12-Intraday-Top-Down-Analysis-f46a6241746a4e4b811044ca674504e5)
+![2022 Content_Page_18.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/0ac8756b-ac8d-4512-8a2b-035d3f3149a8/2022_Content_Page_18.png)
 
-[[ICT Glossary](https://www.notion.so/ICT-Glossary-cda84b61f3de47209a05122dc2f8a0d2)](https://www.notion.so/ICT-Glossary-cda84b61f3de47209a05122dc2f8a0d2)
+![2022 Content_Page_19.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/6125d9ae-420a-4bb6-97a1-b6a74ebfa2c8/2022_Content_Page_19.png)
 
-[[ICT SMART MONEY CONCEPTS The Prop Trader](https://www.notion.so/ICT-SMART-MONEY-CONCEPTS-The-Prop-Trader-9c91712447bc4772af7287fa449fc6b5)](https://www.notion.so/ICT-SMART-MONEY-CONCEPTS-The-Prop-Trader-9c91712447bc4772af7287fa449fc6b5)
+![2022 Content_Page_20.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e7542ab9-50e9-45e9-ad72-b8d922997a64/2022_Content_Page_20.png)
 
-[[2022 Content PDF v1](https://www.notion.so/2022-Content-PDF-v1-50ae7efe490a418e8b64ce14ca1ae4ab)](https://www.notion.so/2022-Content-PDF-v1-50ae7efe490a418e8b64ce14ca1ae4ab)
+![2022 Content_Page_21.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e1ec47bf-1fe1-4eef-a626-9ab84c4fe854/2022_Content_Page_21.png)
 
-[[Inducement](https://www.notion.so/Inducement-469ed40e5c4545a392c99dc1af422d1c)](https://www.notion.so/Inducement-469ed40e5c4545a392c99dc1af422d1c)
+![2022 Content_Page_22.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/92d88a81-9ab3-4086-8ba7-7b6f2c175ff5/2022_Content_Page_22.png)
 
-[[Liquidity](https://www.notion.so/Liquidity-9315ff74055b42ac99a1cb3a63ebb162)](https://www.notion.so/Liquidity-9315ff74055b42ac99a1cb3a63ebb162)
+![2022 Content_Page_23.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b931e12c-ae53-48b5-b5cd-c5ce83abec53/2022_Content_Page_23.png)
 
-[[Fulcrum Points](https://www.notion.so/Fulcrum-Points-20a02d1ac69044e7a4b2486db7526834)](https://www.notion.so/Fulcrum-Points-20a02d1ac69044e7a4b2486db7526834)
+![2022 Content_Page_24.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/81f7489a-c9df-46a0-b548-e322618a7d9c/2022_Content_Page_24.png)
 
-[[FVG Entries](https://www.notion.so/FVG-Entries-38a15c33490f40d5b903c593860879a2)](https://www.notion.so/FVG-Entries-38a15c33490f40d5b903c593860879a2)
+![2022 Content_Page_25.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/5b8491e9-b88a-4a03-a30c-633f1f3aa266/2022_Content_Page_25.png)
 
-[[Market Maker Profile](https://www.notion.so/Market-Maker-Profile-b33edbb8614144419f077d1e163c4f60)](https://www.notion.so/Market-Maker-Profile-b33edbb8614144419f077d1e163c4f60)
+![2022 Content_Page_26.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b0107665-0e88-44da-b69f-05073fb5e21d/2022_Content_Page_26.png)
 
-[[Market Maker Buy Model](https://www.notion.so/Market-Maker-Buy-Model-5af170f2930d432ca2c59f8835b28656)](https://www.notion.so/Market-Maker-Buy-Model-5af170f2930d432ca2c59f8835b28656)
+![2022 Content_Page_27.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/15a06358-d1e5-4140-b9b1-20943be86641/2022_Content_Page_27.png)
 
-[[Market Maker Sell Model](https://www.notion.so/Market-Maker-Sell-Model-26446536199c40cb9511faba04809a66)](https://www.notion.so/Market-Maker-Sell-Model-26446536199c40cb9511faba04809a66)
+![2022 Content_Page_28.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e65690c6-9b71-4275-899d-45108df90910/2022_Content_Page_28.png)
 
-[[Market Structure](https://www.notion.so/Market-Structure-59ff3f4ea0214c45b8c20bcf6ed44d6c)](https://www.notion.so/Market-Structure-59ff3f4ea0214c45b8c20bcf6ed44d6c)
+![2022 Content_Page_29.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/cc53cb8c-28d6-4e00-b627-b3f71904a5b7/2022_Content_Page_29.png)
 
-[[Mitigation Block](https://www.notion.so/Mitigation-Block-fb268fc5743846dabac015a97948e1e7)](https://www.notion.so/Mitigation-Block-fb268fc5743846dabac015a97948e1e7)
+![2022 Content_Page_30.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/12a9fdfd-2f6a-4bc6-afd6-2e3201db70de/2022_Content_Page_30.png)
 
-[[Models](https://www.notion.so/Models-d93265f2cb1b4ad9981a92eb7790c358)](https://www.notion.so/Models-d93265f2cb1b4ad9981a92eb7790c358)
-
-[[Models v1](https://www.notion.so/Models-v1-1288d5ef75b54ac181a822b13617fca1)](https://www.notion.so/Models-v1-1288d5ef75b54ac181a822b13617fca1)
-
-[[Multi-Timeframe Analysis](https://www.notion.so/Multi-Timeframe-Analysis-414b058820e2465dabd6124448563e74)](https://www.notion.so/Multi-Timeframe-Analysis-414b058820e2465dabd6124448563e74)
-
-[
- MMXM Masterclass 
-Part 1](https://www.notion.so/MMXM-Masterclass-Part-1-dc51001fdf894c18a4a2bf8821eeb028)
-
-[[Old Low High Close Template](https://www.notion.so/Old-Low-High-Close-Template-3346cae1ae6140a2b3629d370768e084)](https://www.notion.so/Old-Low-High-Close-Template-3346cae1ae6140a2b3629d370768e084)
-
-[[Order Blocks](https://www.notion.so/Order-Blocks-616a1762543a4210a76e09ed0500fa71)](https://www.notion.so/Order-Blocks-616a1762543a4210a76e09ed0500fa71)
-
-[[OSOK](https://www.notion.so/OSOK-07d6c4c7ddb94c19b6e8fb2979902ba5)](https://www.notion.so/OSOK-07d6c4c7ddb94c19b6e8fb2979902ba5)
-
-[[PM Trend](https://www.notion.so/PM-Trend-62c4e52074774fb49d162b51a0f70abb)](https://www.notion.so/PM-Trend-62c4e52074774fb49d162b51a0f70abb)
-
-[[Power of 3](https://www.notion.so/Power-of-3-badacae571284c46b943554fa4f7648e)](https://www.notion.so/Power-of-3-badacae571284c46b943554fa4f7648e)
-
-[[Price Delivery](https://www.notion.so/Price-Delivery-9b4339e1a39642b9b951b5e949518c95)](https://www.notion.so/Price-Delivery-9b4339e1a39642b9b951b5e949518c95)
-
-[[Opening Gaps : Drawn in Time](https://www.notion.so/Opening-Gaps-Drawn-in-Time-f1011e7449414c8b8c2f6c9f99bbc4a4)](https://www.notion.so/Opening-Gaps-Drawn-in-Time-f1011e7449414c8b8c2f6c9f99bbc4a4)
-
-[[Raid](https://www.notion.so/Raid-b0fb9590b23e4e848e9bbbde4062a3da)](https://www.notion.so/Raid-b0fb9590b23e4e848e9bbbde4062a3da)
-
-[[Range](https://www.notion.so/Range-7225a68bbea541f2aa20239929d6c8e3)](https://www.notion.so/Range-7225a68bbea541f2aa20239929d6c8e3)
-
-[[Rejection Block](https://www.notion.so/Rejection-Block-a3b15306c39f4cea817c7623721e0d93)](https://www.notion.so/Rejection-Block-a3b15306c39f4cea817c7623721e0d93)
-
-[[Seasonality](https://www.notion.so/Seasonality-03f706cfd7d84c9db07acf645504c9c5)](https://www.notion.so/Seasonality-03f706cfd7d84c9db07acf645504c9c5)
-
-[[Scalp Entry](https://www.notion.so/Scalp-Entry-5f4cc7b1718f4b6fb6d26700cbc61e1c)](https://www.notion.so/Scalp-Entry-5f4cc7b1718f4b6fb6d26700cbc61e1c)
-
-[[SMT](https://www.notion.so/SMT-2a779e99a52c487688d5098b7ceff8ff)](https://www.notion.so/SMT-2a779e99a52c487688d5098b7ceff8ff)
-
-[[Stacked PD Array](https://www.notion.so/Stacked-PD-Array-d9e665013d454ed29a2e2bf9e92a083e)](https://www.notion.so/Stacked-PD-Array-d9e665013d454ed29a2e2bf9e92a083e)
-
-[[Top Down Analysis](https://www.notion.so/Top-Down-Analysis-a0516b09f75d431d92582fde34e2b2b5)](https://www.notion.so/Top-Down-Analysis-a0516b09f75d431d92582fde34e2b2b5)
-
-[****[Trading without a Structure Shift / Break - ICT Concepts](https://www.notion.so/Trading-without-a-Structure-Shift-Break-ICT-Concepts-c359cce2afea4708b7204c72c7eab61e)****](https://www.notion.so/Trading-without-a-Structure-Shift-Break-ICT-Concepts-c359cce2afea4708b7204c72c7eab61e)
-
-[[Top Down Analysis - ICT Concepts](https://www.notion.so/Top-Down-Analysis-ICT-Concepts-f91c602a956b476d8f4131b976e69cf2)](https://www.notion.so/Top-Down-Analysis-ICT-Concepts-f91c602a956b476d8f4131b976e69cf2)
-
-[[Turtle Soup](https://www.notion.so/Turtle-Soup-a12b974bc8104780a7485ee92c6948f7)](https://www.notion.so/Turtle-Soup-a12b974bc8104780a7485ee92c6948f7)
-
-[[Trendline liquidity](https://www.notion.so/Trendline-liquidity-8a1071f3ed1941a18487e06b0f30a4b3)](https://www.notion.so/Trendline-liquidity-8a1071f3ed1941a18487e06b0f30a4b3)
-
-[[ICT SMART MONEY CONCEPTS | The Prop Trader](https://theproptrader.co/ict-smart-money/)](https://theproptrader.co/ict-smart-money/)
-
-[[JavaScript is not available.](https://twitter.com/I_Am_The_ICT)](https://twitter.com/I_Am_The_ICT)
+![2022 Content_Page_31.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/0671c045-f067-489d-b694-5d173c01aca2/2022_Content_Page_31.png)
